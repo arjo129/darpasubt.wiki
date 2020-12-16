@@ -17,6 +17,7 @@ src
 [koo@hp subt_ws]$ git clone https://github.com/lekoook/h_comms.git
 [koo@hp subt_ws]$ ls
 darpasubt  h_comms  src  subt
+```
 
 Symlink the packages you want.
 ```
